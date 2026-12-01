@@ -1,0 +1,373 @@
+{
+ "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+ "scheduler": "DPMSolverMultistep",
+ "steps": 30,
+ "guidance": 7.5,
+ "size": [
+  768,
+  432
+ ],
+ "negative_prompt": "cartoon, illustration, painting, anime, 3d render, cgi, deformed, distorted, disfigured, extra limbs, extra wheels, melted car, blurry, lowres, text, watermark, logo, aerial view, top-down view, interior of car, dashboard",
+ "images": [
+  {
+   "file": "g1_01.png",
+   "group": "g1",
+   "variant": 0,
+   "prompt": "dashcam photo from a car, Vietnamese residential street, a white bus parked at the right curb, a small child in school uniform stepping out from behind the front of the parked bus into the road, shophouses, parked motorbikes, daytime, photorealistic, wide angle",
+   "seed": 10000,
+   "safety_blacked_out": false,
+   "kept": false
+  },
+  {
+   "file": "g1_02.png",
+   "group": "g1",
+   "variant": 0,
+   "prompt": "dashcam photo from a car, Vietnamese residential street, a white bus parked at the right curb, a small child in school uniform stepping out from behind the front of the parked bus into the road, shophouses, parked motorbikes, daytime, photorealistic, wide angle",
+   "seed": 10001,
+   "safety_blacked_out": false,
+   "kept": false
+  },
+  {
+   "file": "g1_03.png",
+   "group": "g1",
+   "variant": 0,
+   "prompt": "dashcam photo from a car, Vietnamese residential street, a white bus parked at the right curb, a small child in school uniform stepping out from behind the front of the parked bus into the road, shophouses, parked motorbikes, daytime, photorealistic, wide angle",
+   "seed": 10002,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g1_04.png",
+   "group": "g1",
+   "variant": 0,
+   "prompt": "dashcam photo from a car, Vietnamese residential street, a white bus parked at the right curb, a small child in school uniform stepping out from behind the front of the parked bus into the road, shophouses, parked motorbikes, daytime, photorealistic, wide angle",
+   "seed": 10003,
+   "safety_blacked_out": false,
+   "kept": false
+  },
+  {
+   "file": "g1_05.png",
+   "group": "g1",
+   "variant": 1,
+   "prompt": "car dashcam view, narrow street in Vietnam, yellow school bus parked at the curb, a little girl running out from behind the bus, parked cars, afternoon light, photorealistic",
+   "seed": 11000,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g1_06.png",
+   "group": "g1",
+   "variant": 1,
+   "prompt": "car dashcam view, narrow street in Vietnam, yellow school bus parked at the curb, a little girl running out from behind the bus, parked cars, afternoon light, photorealistic",
+   "seed": 11001,
+   "safety_blacked_out": false,
+   "kept": false
+  },
+  {
+   "file": "g1_07.png",
+   "group": "g1",
+   "variant": 1,
+   "prompt": "car dashcam view, narrow street in Vietnam, yellow school bus parked at the curb, a little girl running out from behind the bus, parked cars, afternoon light, photorealistic",
+   "seed": 11002,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g1_08.png",
+   "group": "g1",
+   "variant": 1,
+   "prompt": "car dashcam view, narrow street in Vietnam, yellow school bus parked at the curb, a little girl running out from behind the bus, parked cars, afternoon light, photorealistic",
+   "seed": 11003,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g2_01.png",
+   "group": "g2",
+   "variant": 0,
+   "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian with umbrella crossing the road in front of the car, wet road reflections, street lights, rain streaks, photorealistic",
+   "seed": 20000,
+   "safety_blacked_out": false,
+   "kept": false
+  },
+  {
+   "file": "g2_02.png",
+   "group": "g2",
+   "variant": 0,
+   "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian with umbrella crossing the road in front of the car, wet road reflections, street lights, rain streaks, photorealistic",
+   "seed": 20001,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g2_03.png",
+   "group": "g2",
+   "variant": 0,
+   "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian with umbrella crossing the road in front of the car, wet road reflections, street lights, rain streaks, photorealistic",
+   "seed": 20002,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g2_04.png",
+   "group": "g2",
+   "variant": 0,
+   "prompt": "dashcam photo, Hanoi street at night, heavy rain, pedestrian with umbrella crossing the road in front of the car, wet road reflections, street lights, rain streaks, photorealistic",
+   "seed": 20003,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g2_05.png",
+   "group": "g2",
+   "variant": 1,
+   "prompt": "car dashcam view at night in Ho Chi Minh City, pouring rain, people in raincoats crossing at a crosswalk, a city bus ahead, headlight glare on wet asphalt, photorealistic",
+   "seed": 21000,
+   "safety_blacked_out": false,
+   "kept": false
+  },
+  {
+   "file": "g2_06.png",
+   "group": "g2",
+   "variant": 1,
+   "prompt": "car dashcam view at night in Ho Chi Minh City, pouring rain, people in raincoats crossing at a crosswalk, a city bus ahead, headlight glare on wet asphalt, photorealistic",
+   "seed": 21001,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g2_07.png",
+   "group": "g2",
+   "variant": 1,
+   "prompt": "car dashcam view at night in Ho Chi Minh City, pouring rain, people in raincoats crossing at a crosswalk, a city bus ahead, headlight glare on wet asphalt, photorealistic",
+   "seed": 21002,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g2_08.png",
+   "group": "g2",
+   "variant": 1,
+   "prompt": "car dashcam view at night in Ho Chi Minh City, pouring rain, people in raincoats crossing at a crosswalk, a city bus ahead, headlight glare on wet asphalt, photorealistic",
+   "seed": 21003,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g3_01.png",
+   "group": "g3",
+   "variant": 0,
+   "prompt": "dashcam photo, narrow Vietnamese alley, parked cars along both sides, people walking, street vendors, daytime, photorealistic",
+   "seed": 30000,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g3_02.png",
+   "group": "g3",
+   "variant": 0,
+   "prompt": "dashcam photo, narrow Vietnamese alley, parked cars along both sides, people walking, street vendors, daytime, photorealistic",
+   "seed": 30001,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g3_03.png",
+   "group": "g3",
+   "variant": 0,
+   "prompt": "dashcam photo, narrow Vietnamese alley, parked cars along both sides, people walking, street vendors, daytime, photorealistic",
+   "seed": 30002,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g3_04.png",
+   "group": "g3",
+   "variant": 0,
+   "prompt": "dashcam photo, narrow Vietnamese alley, parked cars along both sides, people walking, street vendors, daytime, photorealistic",
+   "seed": 30003,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g3_05.png",
+   "group": "g3",
+   "variant": 1,
+   "prompt": "car dashcam view driving slowly in a narrow Hanoi alley, tube houses, a parked car and a parked van, pedestrians walking, sunny day, photorealistic",
+   "seed": 31000,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g3_06.png",
+   "group": "g3",
+   "variant": 1,
+   "prompt": "car dashcam view driving slowly in a narrow Hanoi alley, tube houses, a parked car and a parked van, pedestrians walking, sunny day, photorealistic",
+   "seed": 31001,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g3_07.png",
+   "group": "g3",
+   "variant": 1,
+   "prompt": "car dashcam view driving slowly in a narrow Hanoi alley, tube houses, a parked car and a parked van, pedestrians walking, sunny day, photorealistic",
+   "seed": 31002,
+   "safety_blacked_out": false,
+   "kept": false
+  },
+  {
+   "file": "g3_08.png",
+   "group": "g3",
+   "variant": 1,
+   "prompt": "car dashcam view driving slowly in a narrow Hanoi alley, tube houses, a parked car and a parked van, pedestrians walking, sunny day, photorealistic",
+   "seed": 31003,
+   "safety_blacked_out": false,
+   "kept": false
+  },
+  {
+   "file": "g4_01.png",
+   "group": "g4",
+   "variant": 0,
+   "prompt": "dashcam photo, Vietnamese road in dense fog, a bus and cars ahead with tail lights on, a person standing on the roadside, early morning, photorealistic",
+   "seed": 40000,
+   "safety_blacked_out": false,
+   "kept": false
+  },
+  {
+   "file": "g4_02.png",
+   "group": "g4",
+   "variant": 0,
+   "prompt": "dashcam photo, Vietnamese road in dense fog, a bus and cars ahead with tail lights on, a person standing on the roadside, early morning, photorealistic",
+   "seed": 40001,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g4_03.png",
+   "group": "g4",
+   "variant": 0,
+   "prompt": "dashcam photo, Vietnamese road in dense fog, a bus and cars ahead with tail lights on, a person standing on the roadside, early morning, photorealistic",
+   "seed": 40002,
+   "safety_blacked_out": false,
+   "kept": false
+  },
+  {
+   "file": "g4_04.png",
+   "group": "g4",
+   "variant": 0,
+   "prompt": "dashcam photo, Vietnamese road in dense fog, a bus and cars ahead with tail lights on, a person standing on the roadside, early morning, photorealistic",
+   "seed": 40003,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g4_05.png",
+   "group": "g4",
+   "variant": 1,
+   "prompt": "car dashcam view driving towards the low sun, strong backlight and lens flare, Vietnamese city road, silhouettes of pedestrians crossing, cars and a bus ahead, photorealistic",
+   "seed": 41000,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g4_06.png",
+   "group": "g4",
+   "variant": 1,
+   "prompt": "car dashcam view driving towards the low sun, strong backlight and lens flare, Vietnamese city road, silhouettes of pedestrians crossing, cars and a bus ahead, photorealistic",
+   "seed": 41001,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g4_07.png",
+   "group": "g4",
+   "variant": 1,
+   "prompt": "car dashcam view driving towards the low sun, strong backlight and lens flare, Vietnamese city road, silhouettes of pedestrians crossing, cars and a bus ahead, photorealistic",
+   "seed": 41002,
+   "safety_blacked_out": false,
+   "kept": false
+  },
+  {
+   "file": "g4_08.png",
+   "group": "g4",
+   "variant": 1,
+   "prompt": "car dashcam view driving towards the low sun, strong backlight and lens flare, Vietnamese city road, silhouettes of pedestrians crossing, cars and a bus ahead, photorealistic",
+   "seed": 41003,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g5_01.png",
+   "group": "g5",
+   "variant": 0,
+   "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, city buses, cars, many pedestrians on the sidewalk, motorbikes, evening, photorealistic",
+   "seed": 50000,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g5_02.png",
+   "group": "g5",
+   "variant": 0,
+   "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, city buses, cars, many pedestrians on the sidewalk, motorbikes, evening, photorealistic",
+   "seed": 50001,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g5_03.png",
+   "group": "g5",
+   "variant": 0,
+   "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, city buses, cars, many pedestrians on the sidewalk, motorbikes, evening, photorealistic",
+   "seed": 50002,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g5_04.png",
+   "group": "g5",
+   "variant": 0,
+   "prompt": "dashcam photo, crowded Vietnamese city street at rush hour, city buses, cars, many pedestrians on the sidewalk, motorbikes, evening, photorealistic",
+   "seed": 50003,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g5_05.png",
+   "group": "g5",
+   "variant": 1,
+   "prompt": "car dashcam view in a traffic jam in Ho Chi Minh City at rush hour, green city bus in the next lane, taxis and cars, people crossing between vehicles, late afternoon, photorealistic",
+   "seed": 51000,
+   "safety_blacked_out": false,
+   "kept": true
+  },
+  {
+   "file": "g5_06.png",
+   "group": "g5",
+   "variant": 1,
+   "prompt": "car dashcam view in a traffic jam in Ho Chi Minh City at rush hour, green city bus in the next lane, taxis and cars, people crossing between vehicles, late afternoon, photorealistic",
+   "seed": 51001,
+   "safety_blacked_out": false,
+   "kept": false
+  },
+  {
+   "file": "g5_07.png",
+   "group": "g5",
+   "variant": 1,
+   "prompt": "car dashcam view in a traffic jam in Ho Chi Minh City at rush hour, green city bus in the next lane, taxis and cars, people crossing between vehicles, late afternoon, photorealistic",
+   "seed": 51002,
+   "safety_blacked_out": false,
+   "kept": false
+  },
+  {
+   "file": "g5_08.png",
+   "group": "g5",
+   "variant": 1,
+   "prompt": "car dashcam view in a traffic jam in Ho Chi Minh City at rush hour, green city bus in the next lane, taxis and cars, people crossing between vehicles, late afternoon, photorealistic",
+   "seed": 51003,
+   "safety_blacked_out": false,
+   "kept": false
+  }
+ ]
+}
